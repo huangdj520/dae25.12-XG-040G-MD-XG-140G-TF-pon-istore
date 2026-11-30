@@ -1,9 +1,7 @@
 # SPDX-License-Identifier: MIT
 # Copyright (C) 2026 VIKINGYFY
-
 #CI项目
 name: QCA-ALL
-
 #CI计划
 on:
   #自动编译：当Auto-Clean运行完成后
